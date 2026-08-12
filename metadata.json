@@ -1,0 +1,6 @@
+{
+  "name": "Daily Expenses",
+  "description": "Production-ready personal expense tracking application with automated UPI payment detection, smart categorization, budget management, daily reports, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
