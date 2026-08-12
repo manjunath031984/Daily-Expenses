@@ -42,9 +42,13 @@ npm run dev
 ```
 Access the application at `http://localhost:3000`.
 
-### Step 4: Run with PostgreSQL via Docker Compose
+### Step 4: Run with Docker (Multi-Stage Build)
 ```bash
-docker-compose up --build
+# Build the production Docker image using multi-stage build
+docker build -t daily-expenses .
+
+# Run the container standalone
+docker run -d -p 3000:3000 --name daily-expenses-app daily-expenses
 ```
 
 ---
